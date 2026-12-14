@@ -3,13 +3,13 @@
 #SBATCH --gres=gpu:4
 #SBATCH --ntasks-per-node=1
 #SBATCH --cpus-per-task=128
-#SBATCH --account=training2643
+#SBATCH --account=training2672
 #SBATCH --partition=dc-gpu
 #SBATCH --time=00:20:00
 #SBATCH --output=./slurm_report/%j.out
 #SBATCH --error=./slurm_report/%j.err
 
-#SBATCH --reservation=ai_hpc_day2
+#SBATCH --reservation=course_day2
 
 set -xe
 
